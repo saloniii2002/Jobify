@@ -1,0 +1,76 @@
+# Root .gitignore for JOBIFY
+
+# ─── Environment files & Secrets ────────────────────────────────
+.env
+*.env
+**/.env
+**/.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!*.env.example
+!**/.env.example
+
+# ─── Python ─────────────────────────────────────────────────────
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+ENV/
+env/
+
+# ─── Node / Frontend ────────────────────────────────────────────
+node_modules/
+**/node_modules/
+frontend/dist/
+dist/
+frontend/.vite/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ─── Uploads (private candidate files & resumes) ─────────────────
+uploads/
+**/uploads/
+backend/uploads/
+*.pdf
+
+# ─── SQLite & Local DB files / Dumps ────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+*.sql.bak
+test_phase3.db
+
+# ─── IDE & System ───────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Logs ───────────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── Docker volumes (if mapped locally) ─────────────────────────
+mysql_data/
+
